@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/ece3cc98-201d-4eff-bbd8-ed07961e4606
+
 # KWin 6 Tornado Minimize Effect
 
 Custom 3D tornado funnel minimize/unminimize effect for KDE Plasma 6.8+ (KWin 6), implemented as a native C++ OffscreenEffect plugin with a KCM configuration module.
