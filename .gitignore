@@ -1,0 +1,8 @@
+build/
+pkg_stage/
+*.deb
+*.zip
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json

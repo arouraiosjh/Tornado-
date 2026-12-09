@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Custom KWin Effects"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Deforms minimized windows into a spinning 3D tornado funnel mesh",
+        "Description[el]": "Ρουφάει τα ελαχιστοποιημένα παράθυρα στη μπάρα εργασιών σαν ανεμοστρόβιλος",
+        "EnabledByDefault": true,
+        "License": "GPL",
+        "Name": "Tornado",
+        "Name[el]": "Ανεμοστρόβιλος",
+        "Version": "1.0.0"
+    },
+    "X-KDE-ConfigModule": "kcm_kwin6_effect_tornado_minimize",
+    "org.kde.kwin.effect": {
+        "exclusiveGroup": "minimize"
+    }
+}
